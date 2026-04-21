@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fork & Share — Community Recipes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">🍴</span>
+        <span class="logo-text">Fork &amp; Share</span>
+      </div>
+      <nav class="site-nav">
+        <a href="#recipes">Recipes</a>
+        <a href="#about">About</a>
+        <a href="newsletter.html">Newsletter</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <h1>Community Recipes, <br />Made to Share</h1>
+    <p class="hero-sub">Real food from real people. Cook it, share it, love it.</p>
+  </section>
+
+  <!-- ===================== FILTERS ===================== -->
+  <!-- TODO (Phase 2 Hard): add search input and filter buttons here -->
+  <section class="filters" id="filters">
+    <div class="filters-inner">
+      <!-- Filters and search are injected here by main.js -->
+      <noscript><p style="color:#e74c3c;">Please enable JavaScript to use search and filters.</p></noscript>
+    </div>
+  </section>
+
+  <!-- ===================== RECIPE GRID ===================== -->
+  <main id="recipes" class="recipes-section">
+    <div id="recipe-grid" class="recipe-grid">
+      <!-- Recipe cards are injected here by main.js -->
+      <!-- Do not hardcode cards — always load from recipes/catalog.json -->
+    </div>
+    <p id="empty-state" class="empty-state" style="display:none;">
+      No recipes match your filters. Try a different combination.
+    </p>
+  </main>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="about-section">
+
+    <div class="about-intro">
+      <span class="about-eyebrow">Our Story</span>
+      <h2>From One Kitchen Table<br/>to Thousands</h2>
+      <p class="about-lead">Fork &amp; Share started with a handwritten notebook, a stubborn grandmother, and the firm belief that the best recipes should never be lost.</p>
+    </div>
+
+    <div class="about-timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-icon">👵</div>
+        <div class="timeline-content">
+          <span class="timeline-year">1963</span>
+          <h3>Nonna Rosa's Kitchen</h3>
+          <p>In a small apartment in Palermo, Rosa Ferrante spent every Sunday morning cooking for her seven children. She never measured a thing — a pinch of this, a handful of that. Her recipes lived in her hands, not on paper. Her granddaughter Elena always said: <em>"We have to write these down before they disappear."</em></p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-icon">📓</div>
+        <div class="timeline-content">
+          <span class="timeline-year">1991</span>
+          <h3>The Notebook</h3>
+          <p>At sixteen, Elena began transcribing Rosa's recipes into a worn yellow notebook — converting pinches into grams, guesses into timings. Over three summers she filled 94 pages. When Rosa passed in 1998, that notebook was the family's most prized possession.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-icon">✈️</div>
+        <div class="timeline-content">
+          <span class="timeline-year">2004</span>
+          <h3>A New Country, the Same Table</h3>
+          <p>Elena moved to London with her husband Marco and their daughter Giulia. Far from home, cooking became their anchor. Friends from work, neighbours, people from everywhere — they all gathered around the table, and everyone brought something. The notebook grew thicker. New dishes, new hands, new stories.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-icon">💻</div>
+        <div class="timeline-content">
+          <span class="timeline-year">2026</span>
+          <h3>Fork &amp; Share</h3>
+          <p>Giulia, now a developer, finally convinced her mother to put the notebook online. "But not just our recipes," Elena insisted. "Everyone's." And so Fork &amp; Share was born — a place where every home cook can contribute, every dish has a story, and no recipe is ever lost again.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="about-values">
+      <div class="value-card">
+        <span class="value-icon">🤝</span>
+        <h4>Community First</h4>
+        <p>Every recipe comes from a real person. We never publish anything we haven't cooked ourselves.</p>
+      </div>
+      <div class="value-card">
+        <span class="value-icon">📖</span>
+        <h4>No Recipe Left Behind</h4>
+        <p>The dishes passed down in families deserve to be preserved. We're here to make sure they are.</p>
+      </div>
+      <div class="value-card">
+        <span class="value-icon">🌍</span>
+        <h4>Every Table Welcome</h4>
+        <p>Good food has no borders. From Palermo to Seoul, every kitchen has something worth sharing.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Fork &amp; Share. Made with love and too much butter.</p>
+  </footer>
+
+  <!-- Main script: loads catalog and renders cards -->
+  <script src="main.js"></script>
+
+</body>
+</html>
